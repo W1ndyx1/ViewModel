@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "w1ndy",
+  "version": "${version}",
+  "name": "ViewModel",
+  "description": "Мод для комфортной игры",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/w1ndy/icon.png",
+  "environment": "*",
+  "accessWidener": "w1ndy.accesswidener",
+  "entrypoints": {
+    "client": [
+      "me.w1ndy.client.ViewModelClient"
+    ],
+    "main": [
+      "me.w1ndy.ViewModel"
+    ]
+  },
+  "mixins": [
+    "w1ndy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

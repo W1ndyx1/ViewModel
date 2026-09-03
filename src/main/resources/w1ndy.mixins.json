@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.w1ndy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GuiMixin",
+    "ItemInHandRendererMixin",
+    "MouseHandlerMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "maxShiftBy": 2,
+    "defaultRequire": 0
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "mixinextras": {
+    "minVersion": "0.5.3"
+  }
+}
